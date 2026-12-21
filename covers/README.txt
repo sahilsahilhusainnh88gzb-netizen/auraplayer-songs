@@ -1,0 +1,1 @@
+AuraPlayer Originals cover art folder (.jpg, .png, or .webp, recommended 500x500 px under 500 KB).
